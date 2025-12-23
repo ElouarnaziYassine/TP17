@@ -1,0 +1,22 @@
+{
+  "name": "json-xml-protobuf-lab",
+  "version": "1.0.0",
+  "description": "Comparative analysis of serialization formats: JSON vs XML vs Protocol Buffers.",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "serialization",
+    "json",
+    "xml",
+    "protobuf",
+    "performance"
+  ],
+  "author": "Student Lab",
+  "license": "ISC",
+  "dependencies": {
+    "protobufjs": "^7.5.4",
+    "xml-js": "^1.6.11"
+  }
+}
